@@ -10,6 +10,6 @@ With VirtuosoCRM, you can:
 - Visualize your data in an intuitive and attractive way, with graphs, tables and interactive panels.
 - Get detailed reports and statistics on the state of your business, your sales, your customers and your opportunities.
 - Receive recommendations and suggestions from artificial intelligence, based on the analysis of your data and the learning of your preferences and objectives.
-- Interact with the artificial intelligence by voice or text, and ask it questions, request tasks or make requests.                                                                          - Take advantage of artificial intelligence to automate processes, generate alerts, detect anomalies, predict trends and discover insights.
+- Interact with the artificial intelligence by text, and ask it questions, request tasks or make requests.                                                                          - Take advantage of artificial intelligence to generate alerts, detect anomalies, predict trends and discover insights.
 
 VirtuosoCRM is the webapp that helps you take your business to the next level, with the help of artificial intelligence that adapts to you and offers you tailored solutions. Try it for free and discover everything it can do for you. VirtuosoCRM, the intelligent CRM that understands you.
