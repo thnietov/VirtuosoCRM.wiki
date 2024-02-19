@@ -207,3 +207,159 @@ The AI framework should support scalable machine learning models to accommodate 
 ![imagen_2024-02-18_222021890](https://github.com/thnietov/VirtuosoCRM/assets/133439045/700d79de-5b34-4200-9fa2-a669a8595645)
 
 
+## 3.2. Functions
+
+Functional Requirements:
+
+1. User Registration:
+   - The system should allow users to register with personal information such as name, email, and password.
+   - There should be an email verification during the registration process.
+
+2. Task Automation:
+
+   - VirtuosoCRM should automate task assignments to travel agents based on workload and skills.
+
+3. Customer Behavior Analysis:
+
+ - The system should perform customer behavior analysis based on previous interactions to personalize offers and suggestions.
+
+4. Recommendation System:
+
+   - There should be a recommendation system that suggests travel destinations, packages, and additional services based on customer preferences.
+
+5. Real-Time Reports:
+
+   - VirtuosoCRM should provide real-time reports on customer activity, agent performance, and market trends.
+
+6. Customer Profile Management:
+
+   - Users should be able to create and update their profiles, including contact details, travel preferences, and loyalty program information.
+
+7. Booking and Reservation System:
+
+   - VirtuosoCRM must include a secure booking and reservation system that allows customers to browse, select, and book travel services such as flights, accommodations, and activities.
+
+8. Communication Platform:
+
+   - The system should provide a communication platform for seamless interaction between customers and travel agents, including messaging and video conferencing features.
+
+9. Payment Gateway Integration:
+
+   - There should be integration with a secure payment gateway to facilitate online transactions for booking and purchasing travel services.
+
+10. Feedback and Review System:
+
+    - VirtuosoCRM should include a feedback and review system for customers to provide ratings and reviews for booked services, enhancing transparency and trust.
+
+11. Integration with External APIs:
+
+    - The system should be able to integrate with external APIs for accessing additional travel-related information, such as weather forecasts, local events, and currency exchange rates.
+
+
+
+
+
+## 3.3. Usability requirements
+ 
+1.Intuitive User Interface:
+   - The user interface should be intuitive, with a clear and consistent layout, navigation, and design to facilitate easy interaction for both customers and travel agents.
+
+2. Responsive Design:
+   - VirtuosoCRM should have a responsive design to ensure optimal usability across various devices, including desktops, tablets, and mobile devices.
+
+3. Accessibility:
+   - The system must adhere to accessibility standards (such as WCAG) to ensure that users with disabilities can navigate and use the application effectively.
+
+4. User Guidance and Help Features:
+   - Provide in-app guidance, tooltips, and contextual help features to assist users in understanding system functionalities and features.
+
+5. Error Handling and Feedback:
+   - The system should provide clear and user-friendly error messages, along with suggestions for resolution, to guide users in case of input errors or system issues.
+
+6. Consistent Terminology and Language:
+   - Maintain consistency in the use of terminology and language throughout the system to avoid confusion and enhance user understanding.
+
+7. Personalization Options:
+   - Allow users to customize their interface settings, such as font size, color schemes, and layout preferences, to enhance individual user experience.
+
+8. Efficient Task Completion:
+   - Design workflows and processes to minimize the number of steps required to complete common tasks, ensuring efficient and streamlined user interactions.
+
+9. Feedback Mechanism:
+   - Implement a feedback mechanism, such as surveys or feedback forms, to gather user opinions and suggestions for continuous improvement.
+
+10. Search Functionality:
+    - Include a robust search feature that allows users to quickly locate information, bookings, or specific functionalities within the CRM.
+
+11. Loading Time Optimization:
+    - Optimize loading times for pages and features to ensure that users experience minimal delays and can navigate the system smoothly.
+
+12. User Training and Onboarding:
+    - Provide user training materials, tutorials, and onboarding processes for both customers and travel agents to familiarize them with the system's features and functionalities.
+
+## 3.4. Performance requirements
+
+1. Response Time:
+   - The system should have a maximum response time of 2 seconds for any user interactions, such as loading pages, processing transactions, and executing queries.
+
+2. Concurrent Users:
+   - VirtuosoCRM must support a minimum of 500 concurrent users without a significant degradation in system performance.
+
+3. Transaction Throughput:
+   - The system should be able to handle a minimum of 100 transactions per second during peak usage periods.
+
+4. Data Retrieval Speed:
+   - Database queries for customer information, bookings, and other relevant data should return results within 1 second under normal operating conditions.
+
+5. Scalability:
+   - The system should be scalable to accommodate a 20% increase in the user base and data volume over the next 12 months without compromising performance.
+
+6. Load Testing:
+   - Conduct load testing to ensure the system's performance under heavy user loads, verifying that it remains stable and responsive.
+
+7. Resource Utilization:
+   - Monitor and optimize resource utilization, ensuring efficient use of server resources (CPU, memory, disk) to maintain optimal system performance.
+
+8. Network Latency:
+   - Minimize network latency to ensure quick data transfer between the server and client devices, aiming for a latency of less than 100 milliseconds.
+
+9. Caching Mechanism:
+   - Implement an effective caching mechanism for frequently accessed data to reduce the load on the server and enhance response times.
+
+10. Data Backup Time:
+   - Automated data backup processes should not exceed 1 hour, and the backup system should operate in the background without affecting regular system performance.
+
+## 3.5. Logical database requirements
+
+1. Relational Database:
+   - VirtuosoCRM should use a relational database management system (RDBMS) to organize and manage structured data efficiently.
+
+
+2. Data Model:
+   - Define a comprehensive and normalized data model that represents entities such as customers, bookings, agents, and interactions to maintain data integrity and consistency.
+
+3. Data Security:
+   - Implement robust data security measures, including encryption of sensitive data (such as customer information and payment details) and access controls to restrict unauthorized access.
+
+4. Scalability:
+   - Design the database to be scalable, allowing for an increase in data volume without compromising performance. This may include partitioning tables and optimizing indexes.
+
+5. Data Backup and Recovery:
+   - Establish a regular automated backup schedule to prevent data loss. Define recovery procedures to restore the database to a consistent state in case of failures.
+
+6. Compatibility with AI Framework:
+   - Ensure compatibility between the database and the chosen AI framework for seamless integration of behavioral analysis, recommendation systems, and other AI-driven features.
+
+7. Database Transactions:
+   - Utilize database transactions to ensure the atomicity, consistency, isolation, and durability (ACID properties) of operations, particularly for critical processes like financial transactions.
+
+8. Data Archiving:
+    - Implement data archiving strategies to manage historical data, ensuring that the database remains performant while retaining access to essential information.
+
+9. Database Monitoring:
+    - Establish monitoring tools and procedures to regularly check the health and performance of the database, enabling proactive identification and resolution of potential issues.
+
+10. Data Migration Plan:
+    - Develop a data migration plan for the transition to VirtuosoCRM, ensuring the accurate and secure transfer of existing data from legacy systems to the new database
+
+
