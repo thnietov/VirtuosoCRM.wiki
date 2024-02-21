@@ -44,13 +44,17 @@ These succinct subsubsections collectively offer a comprehensive understanding o
    
 ### 1.3.1. Product perspective
 
+
 VirtuosoCRM System's Relationship to Other Related Products:
 
+
 System Interfaces:
-Description: VirtuosoCRM interfaces with external systems, such as existing CRM databases and other data repositories within the travel agency.
+
+Description: 
+VirtuosoCRM interfaces with external systems, such as existing CRM databases and other data repositories within the travel agency.
 Integration Points: Defines how virtuosoCRM interacts with external systems, ensuring seamless data exchange and compatibility.
 User Interfaces:
-Description: Specifies the user interfaces for administrators, agents, and analysts within virtuosoCRM.
+Description:Specifies the user interfaces for administrators, agents, and analysts within virtuosoCRM.
 Usability Guidelines: Outlines design principles and guidelines for intuitive and user-friendly interfaces.
 Hardware Interfaces:
 Description: Identifies hardware requirements, specifying the compatibility of virtuosoCRM with servers, databases, and other essential components.
