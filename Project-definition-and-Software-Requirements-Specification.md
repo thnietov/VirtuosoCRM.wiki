@@ -50,7 +50,7 @@ VirtuosoCRM System's Relationship to Other Related Products:
 
 System Interfaces:
 
-Description: 
+Description:
 VirtuosoCRM interfaces with external systems, such as existing CRM databases and other data repositories within the travel agency.
 Integration Points: Defines how virtuosoCRM interacts with external systems, ensuring seamless data exchange and compatibility.
 User Interfaces:
