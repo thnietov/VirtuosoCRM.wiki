@@ -30,7 +30,7 @@ Foster Customer Loyalty: Create positive experiences for increased customer loya
 d) Consistency with Higher-Level Specifications:
 This detailed scope aligns with higher-level specifications such as the system requirements specification, ensuring coherence in the overall project objectives, features, and functionality. The detailed functionality outlined here supports the broader goals articulated in higher-level documents.
 
-###1.3. Product Overview
+### 1.3. Product Overview
 Product Overview Subsections:
 
 1. System Context: Illustrates virtuosoCRM's environment, key components, interfaces, and integration points with external systems.
