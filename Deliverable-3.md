@@ -10,9 +10,14 @@ For this deliverble we chnged the deployment diagram to be more according to the
 
 ## Corporate image
 Logo:
+
 ![VirtuosoCRM logo](https://github.com/thnietov/VirtuosoCRM/assets/111325692/bad07a93-4d34-4b41-a994-2de278c1b910)
+
 Solgan:
+
 Descubre destinos, conquista clientes: IA para tu agencia.
+
 Color palette:
+
 ![VirtuosoCRM color palette](https://github.com/thnietov/VirtuosoCRM/assets/111325692/e79eb130-4aa5-4008-8046-076098786ae1)
 
