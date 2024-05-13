@@ -31,4 +31,12 @@ Color palette:
 
 ![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/013ea345-e55c-4ffa-9cca-ef63514ea787)
 
+José David: Esta ultima semana me centre mas que todo en el documento del entregable 3 y en la organización del wiki, en cuanto a impedimentos diria que el principal es decidir que puede ir en el diagrama que me correspondia con respecto a esta entrega y la proxima semana me centrare en el entregable 4, tanto en el documento como en el codigo.
+
+
+
+
+## Retrospective
+
+
 
