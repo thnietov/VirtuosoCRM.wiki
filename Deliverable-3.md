@@ -21,3 +21,14 @@ Color palette:
 
 ![VirtuosoCRM color palette](https://github.com/thnietov/VirtuosoCRM/assets/111325692/e79eb130-4aa5-4008-8046-076098786ae1)
 
+## Weekly meetings
+
+![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/f0d510eb-d307-497e-a03f-7a07db17635c)
+
+
+![Imagen de WhatsApp 2024-05-08 a las 21 29 53_90408b44](https://github.com/thnietov/VirtuosoCRM/assets/111325692/eca612b3-7ce7-4f00-a93e-08e2bd988642)
+
+
+![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/013ea345-e55c-4ffa-9cca-ef63514ea787)
+
+
