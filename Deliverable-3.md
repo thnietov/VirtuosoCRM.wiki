@@ -31,12 +31,21 @@ Color palette:
 
 ![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/013ea345-e55c-4ffa-9cca-ef63514ea787)
 
-José David: Esta ultima semana me centre mas que todo en el documento del entregable 3 y en la organización del wiki, en cuanto a impedimentos diria que el principal es decidir que puede ir en el diagrama que me correspondia con respecto a esta entrega y la proxima semana me centrare en el entregable 4, tanto en el documento como en el codigo.
+José David Toro: Esta ultima semana me centre mas que todo en el documento del entregable 3 y en la organización del wiki, en cuanto a impedimentos diria que el principal es decidir que puede ir en el diagrama que me correspondia con respecto a esta entrega y la proxima semana me centrare en el entregable 4, tanto en el documento como en el codigo.
 
+Thomas Nieto:
+
+Juan Esteban Martinez: 
 
 
 
 ## Retrospective
 
+![Imagen de WhatsApp 2024-05-13 a las 18 14 52_3167776a](https://github.com/thnietov/VirtuosoCRM/assets/111325692/a30b743c-58de-4ec1-8b3c-0772f25505a4)
 
+During this meeting we concluded that we weren´t doing things in a correct way, so we decided to start distributing work differently to what we had been doing before, this has helped us improve on overall productivity and on actually making improvements over the days we had to remake this deliverable.
+
+We decided that we needed to change the approach that we had before which was to split the work equally, which was actually slowing us down. However we are still spliting the work somewhat equally, but we are taking into account what each of us can do better and faster.
+
+WE also talked about how we needed to stop leaving things for the last day, which is something we had been doing before, and that really was hurting us a lot in matters of productivity and on getting things done, so we agrred to continue working on the project everyday we can.
 
