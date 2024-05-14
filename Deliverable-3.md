@@ -39,7 +39,9 @@ https://youtu.be/nkp-49E_88Y
 
 José David Toro: Esta ultima semana me centre mas que todo en el documento del entregable 3 y en la organización del wiki, en cuanto a impedimentos diria que el principal es decidir que puede ir en el diagrama que me correspondia con respecto a esta entrega y la proxima semana me centrare en el entregable 4, tanto en el documento como en el codigo.
 
-Thomas Nieto: 
+Thomas Nieto: Que hice esta semana: Agregué la funcionalidad de ventas al desarrollo que incluye también la creación de productos, todas las visualizaciones y los modelos en la base de datos
+Que impedimentos tuve: El registro de las ventas es un poco complejo pues consta de muchas partes que pueden ser tan obvias sino hasta que se está construyendo, tales como que debemos tener productos registrados para poder vender y a su mismo tiempo debemos tener una forma de registrarlos  y así sucesivamente se tuvo que crear mas partes no tan obvias
+Que haré la próxima semana: Ya teniendo el registro de ventas, poblaré la base de datos con mas información para luego integrar la inteligencia artificial al desarrollo y tener lista información con la cual hacer pruebas
 
 Juan Esteban Martinez: Esta semana me centre en completar y revisar los requerimientos y puntos de la entrega 3. Por mi parte, presenté un cambio en el diagrama de componentes y mi mayor problema fue ver como reorganizaba las funciones para centrar todo hacia el cliente
 
