@@ -36,7 +36,7 @@ José David Toro: Esta ultima semana me centre mas que todo en el documento del 
 
 Thomas Nieto:
 
-Juan Esteban Martinez: 
+Juan Esteban Martinez: Esta semana me centre en completar y revisar los requerimientos y puntos de la entrega 3. Por mi parte, presenté un cambio en el diagrama de componentes y mi mayor problema fue ver como reorganizaba las funciones para centrar todo hacia el cliente
 
 
 
