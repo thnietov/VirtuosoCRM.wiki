@@ -3,7 +3,8 @@
 For this deliverble we changed the deployment diagram to be more according to the sprint, in which we added the forum to create and/or edit a customer, we created the different packages the customers can buy, and we incorporated Gemini´s artificial intelligence so it can recommend different options to the customer of what the should buy based on their needs. It was created using Django and the programming languages are mainly python and for the user interfaces we used html. The database we are using is PostgreSQL and it uses ORM (Object-Relational Mapping) which is provided by Django to facilitate the interactions between the application and the database.
 
 ## Component diagram
-
+![Imagen de WhatsApp 2024-05-13 a las 20 42 04_0fb0be04](https://github.com/thnietov/VirtuosoCRM/assets/111325692/4ee9c084-0404-4a78-86fe-85d4db905b74)
+The diagram has changed compared to the previous one because, in this version, the data is based on the relationship with the client. In other words, in the previous diagram, the client was just a user who provided information, but in this diagram, we can see how the client is a fundamental part of the CRM because the recommendations of the artificial intelligence are based on the information provided by the client.
 
 ## Data model
 
