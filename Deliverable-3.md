@@ -7,6 +7,7 @@ For this deliverble we changed the deployment diagram to be more according to th
 The diagram has changed compared to the previous one because, in this version, the data is based on the relationship with the client. In other words, in the previous diagram, the client was just a user who provided information, but in this diagram, we can see how the client is a fundamental part of the CRM because the recommendations of the artificial intelligence are based on the information provided by the client.
 
 ## Data model
+![Imagen de WhatsApp 2024-05-13 a las 21 55 49_bcb42966](https://github.com/thnietov/VirtuosoCRM/assets/111325692/60fe7f00-8e56-41d6-bd79-c425b6158cb6)
 
 
 ## Corporate image
@@ -38,7 +39,7 @@ https://youtu.be/nkp-49E_88Y
 
 José David Toro: Esta ultima semana me centre mas que todo en el documento del entregable 3 y en la organización del wiki, en cuanto a impedimentos diria que el principal es decidir que puede ir en el diagrama que me correspondia con respecto a esta entrega y la proxima semana me centrare en el entregable 4, tanto en el documento como en el codigo.
 
-Thomas Nieto:
+Thomas Nieto: 
 
 Juan Esteban Martinez: Esta semana me centre en completar y revisar los requerimientos y puntos de la entrega 3. Por mi parte, presenté un cambio en el diagrama de componentes y mi mayor problema fue ver como reorganizaba las funciones para centrar todo hacia el cliente
 
