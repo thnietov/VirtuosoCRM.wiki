@@ -22,6 +22,10 @@ Color palette:
 
 ![VirtuosoCRM color palette](https://github.com/thnietov/VirtuosoCRM/assets/111325692/e79eb130-4aa5-4008-8046-076098786ae1)
 
+## Video
+https://youtu.be/nkp-49E_88Y
+
+
 ## Weekly meetings
 
 ![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/f0d510eb-d307-497e-a03f-7a07db17635c)
