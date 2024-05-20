@@ -13,6 +13,7 @@
 # Usability analysis
 
 # Future work
+In the future, VirtuosoCRM could include additional functionalities such as integration with blockchain technology which could improve security and transparency in transactions. Expanding multi-language support and incorporating real-time translation services would cater to a broader global audience. Advanced analytics dashboards with customizable metrics and more robust third-party API integrations could also be added to streamline operations and enhance user experience further. Augmented reality (AR) and virtual reality (VR) integrations to offer immersive travel previews for customers.
 
 # Video
 
