@@ -33,6 +33,7 @@ For the implementation view we create the sell component that is connected to th
 
 ## Data model
 ![Imagen de WhatsApp 2024-05-13 a las 21 56 02_2f065a09](https://github.com/thnietov/VirtuosoCRM/assets/111325692/f02be9ab-ad9a-489e-b17f-cf33a3dda43d)
+
 For this deliverable we didn´t need to change the data model from the last deliverable, since we had alredy created every relation we needed for the project, and how they are stored and accesed. For this delivery we worked more on this relations, however we did not create new ones.
 
 # Usability analysis
@@ -54,7 +55,9 @@ In the future, VirtuosoCRM could include additional functionalities such as inte
 ## Weekly meetings
 ![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/80f6dca6-ffcf-4e30-9190-cbf7669fe1fb)
 ![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/b4b2438b-cda0-481d-8859-bd5170ae3d8c)
+Jose David: Last week and this week were kind of similar for me, I worked on the front end of the project making it look nicer and fixing some errors we had which were pointed out by an user. I also focused on the deliverable´s document and the wiki of the project so it looks organized and clean. The main problem I encountered was wuth the deployment diagram, for this diagram I had to watch a lot of videos, and they all said different things about how to correctly design this diagram.
 
 
 ## Retrospective
 ![Imagen de WhatsApp 2024-05-21 a las 21 14 57_40c13540](https://github.com/thnietov/VirtuosoCRM/assets/111325692/42e6bd70-00c4-43c8-96cf-2f021de478eb)
+We think that we should continue this project because we think the idea is good and we can either use it or sell in the future so we need to keep working on it and making it better. Also we should continue helping each other out the way that we did during this project whih¿ch is a good quality to learn for teamwork, for example if either of us didn't know how to do something or had a question the other two of us would help him solve the problem or explained how it works. We also talked about how we should start learning and practicing everyday about some of the things we didn´t know about during the development of the project and other things we could use in the future because this project is a great example of what we are able to do now and what we can accomplish in the future. We all agreed that we must stop leaving work for the days just before the deliverable had to be turned in, because it was one of the things that affected us the most in grades and the corrct development of the project, so we learned our lesson and decided to always try to work on everything in the future since the day it is assigned to us so we can do better deliverables, homeworks, projects, among others in the future. 
