@@ -1,5 +1,23 @@
 # Project requirements
 
+| Requirement Identifier | Requirement                     | Developed (Yes/No) |
+|------------------------|---------------------------------|--------------------|
+| RF1                    | User Registration               | Yes                |
+| RF2                    | Customer Behavior Analysis      | Yes                |
+| RF3                    | Recommendation System           | Yes                |
+| RF4                    | Real-Time Reports               | Yes                |
+| RF5                    | Customer Profile Management     | Yes                |
+| RF6                    | Booking and Reservation System  | Yes                |
+| RF7                    | Integration with External API   | Yes                |
+| RF8                    | Payment Gateway Integration     | No                 |
+| RF9                    | Communication Platform          | No                 |
+| RN1                    | Intuitive User Interface        | Yes                |
+| RN2                    | Easy Accessibility              | Yes                |
+| RN3                    | Quick Response Time             | Yes                |
+| RN4                    | Personalization Options         | No                 |
+| RN5                    | Search Functionality            | Yes                |
+
+
 # Infographic
 ![Imagen de WhatsApp 2024-05-20 a las 14 50 31_9a9231ac](https://github.com/thnietov/VirtuosoCRM/assets/111325692/06366d2d-8489-4ea6-b8b7-c8ab9f0f5a67)
 
