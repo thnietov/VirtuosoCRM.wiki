@@ -26,6 +26,7 @@
 
 ## Implementation view
 
+
 ## Data model
 ![Imagen de WhatsApp 2024-05-13 a las 21 56 02_2f065a09](https://github.com/thnietov/VirtuosoCRM/assets/111325692/f02be9ab-ad9a-489e-b17f-cf33a3dda43d)
 For this deliverable we didn´t need to change the data model from the last deliverable, since we had alredy created every relation we needed for the project, and how they are stored and accesed. For this delivery we worked more on this relations, however we did not create new ones.
