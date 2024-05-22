@@ -25,6 +25,7 @@
 ## Deployment view
 
 ## Implementation view
+![Component Diagram (2)](https://github.com/thnietov/VirtuosoCRM/assets/158304272/067c2f63-1704-4078-80c7-276bb8fe7366)
 
 
 ## Data model
