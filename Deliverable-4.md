@@ -56,7 +56,7 @@ In the future, VirtuosoCRM could include additional functionalities such as inte
 ![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/80f6dca6-ffcf-4e30-9190-cbf7669fe1fb)
 ![image](https://github.com/thnietov/VirtuosoCRM/assets/111325692/b4b2438b-cda0-481d-8859-bd5170ae3d8c)
 
-Jose David: Last week and this week were kind of similar for me in terms of this deliverable, I worked on the front-end of the project making it look nicer and fixing some errors we had which were pointed out by an user. I also focused on the deliverable´s document and the wiki of the project so it looks organized and clean. The main problem I encountered was wuth the deployment diagram, for this diagram I had to watch a lot of videos, and they all said different things about how to correctly design this diagram.
+Jose David: Last week and this week were kind of similar for me in terms of this deliverable, I worked on the front-end of the project making it look nicer and fixing some errors we had which were pointed out by an user. I also focused a lot on the deliverable´s document and the wiki of the project so it looks organized and clean. The main problem I encountered was wuth the deployment diagram, for this diagram I had to watch a lot of videos, and they all said different things about how to correctly design this diagram.
 
 
 ## Retrospective
