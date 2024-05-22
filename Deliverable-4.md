@@ -26,6 +26,7 @@
 
 ## Implementation view
 ![Component Diagram (2)](https://github.com/thnietov/VirtuosoCRM/assets/158304272/067c2f63-1704-4078-80c7-276bb8fe7366)
+For the implementation view we create the sell component that is connected to the client and the supervisor. also we arrange better the diagram in order to connect better the diagram to the requirements, all the data is going to be storage on the database and this data is going to be analized by the AI and the suggestiosn are going to be gived to the supervisor
 
 
 ## Data model
