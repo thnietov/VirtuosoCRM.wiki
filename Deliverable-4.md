@@ -23,10 +23,12 @@
 
 # System design
 ## Deployment view
+![deployment diagram](https://github.com/thnietov/VirtuosoCRM/assets/111325692/549ec433-ae66-4577-97ba-f2fe35b13bf1)
+For the deployment view we have one esecution environment wich can be run in PC in either Windows or Mac OS, in this execution environment you can find the web client which is the server we can run using manage.py runserver, where we can find most of the functionalities, connected to this we have the web server, in this one we can find the use of Gemini´s API to request to this artifficial intelligence the best recommendations for each client, depending on when his last purchase was made or if the customer even has a purchase at all. Connected to this are the database server in which we use PostgreSQL to store Users and clients and the products and the sales. Also connected to the web server is the application server in which we display the framework that we use, which is Django and the programming languages we use, Python and HTML.
 
 ## Implementation view
 ![Component Diagram (2)](https://github.com/thnietov/VirtuosoCRM/assets/158304272/067c2f63-1704-4078-80c7-276bb8fe7366)
-For the implementation view we create the sell component that is connected to the client and the supervisor. also we arrange better the diagram in order to connect better the diagram to the requirements, all the data is going to be storage on the database and this data is going to be analized by the AI and the suggestiosn are going to be gived to the supervisor
+For the implementation view we create the sell component that is connected to the client and the supervisor. also we arrange better the diagram in order to connect better the diagram to the requirements, all the data is going to be stored on the database and this data is going to be analized by the AI and the suggestions are going to be given to the supervisor.
 
 
 ## Data model
