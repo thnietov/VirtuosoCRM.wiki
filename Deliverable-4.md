@@ -51,6 +51,7 @@ In the future, VirtuosoCRM could include additional functionalities such as inte
 
 # Video
 https://youtu.be/14-1l11j0IE?si=2MUtry1SRlhCusxB
+
 In this link you can find the video than explains this deliverable, in which you can see the elevator pitch, the working program(with the correction of the problem we had during the review, that didn´t change the prompt sent to Gemini´s API, so it showed the same text despite the user having or not having purchased before) and the changes the users suggested that we should make.
 
 # Project management
@@ -62,6 +63,9 @@ Jose David Toro: Last week and this week were kind of similar for me in terms of
 
 Juan Esteban Martínez: This week I set out to finalize the adjustments for the requirements of deliverable 4 to ensure everything aligns with what was covered in deliverable 1. I modified the component diagram to better match the requirements, and my biggest obstacle was implementing the database since I had never worked with PostgreSQL before.
 
+Thomas Nieto: Last week: I implemented a statistics section in each client's details. The problem I encountered was that the database was not populated, so I had to register sales at the last minute to be able to test.
+
+This week: I implemented the AI functionality that generates recommendations based on each client's sales. A problem I had was managing these recommendations with an array, and Django's way of handling arrays can lead to ambiguity when dealing with both an object and an array simultaneously.
 
 ## Retrospective
 ![Imagen de WhatsApp 2024-05-21 a las 21 14 57_40c13540](https://github.com/thnietov/VirtuosoCRM/assets/111325692/42e6bd70-00c4-43c8-96cf-2f021de478eb)
